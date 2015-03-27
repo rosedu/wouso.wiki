@@ -74,7 +74,7 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 
 * The **player** clicks on "Team Quest", where he finds the "Invitations" section.
 * The **player** finds the team in the list of invitations and clicks "Accept".
-* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is no longer visible.
+* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is emptied and no longer visible.
 * If the **team** is full, the **player** gets a message saying "The team was filled meanwhile." and the invitation is removed from the list.
 * The "Team Quest" page is refreshed.
 
@@ -147,7 +147,7 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 # Stories for the actual gameplay
 
 ### Starting a quest
-**Trigger:** A **player** / a **team** member wants to start the quest.
+**Trigger:** A **player** wants to start the quest.
 
 **Precondition:** There is an active quest.
 
@@ -180,9 +180,9 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 
 
 ### Unlocking the final level
-**Trigger:** A **player** / a **team** answers the last active question of a level.
+**Trigger:** A **team** answers the last active question of a level.
 
-**Precondition:** The **player** / **player**'s **team** has finished the last but one level.
+**Precondition:** The **team** has finished the last but one level.
 
 **Scenario:**
 
@@ -192,9 +192,9 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 
 
 ### Finishing a quest
-**Trigger:** A **player** / a **team** finishes the quest.
+**Trigger:** A **team** finishes the quest.
 
-**Precondition:** The current level of the **player** / **team** is the final one.
+**Precondition:** The current level of the **team** is the final one.
 
 **Scenario:**
 
