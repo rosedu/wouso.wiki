@@ -74,7 +74,7 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 
 * The **player** clicks on "Team Quest", where he finds the "Invitations" section.
 * The **player** finds the team in the list of invitations and clicks "Accept".
-* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is emptied and no longer visible.
+* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is no longer visible.
 * If the **team** is full, the **player** gets a message saying "The team was filled meanwhile." and the invitation is removed from the list.
 * The "Team Quest" page is refreshed.
 
@@ -113,6 +113,20 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 * The **owner** clicks on "Team Quest", where he finds the "Requests" section.
 * The **owner** finds the **player** in the list of requests and clicks "Refuse".
 * The request is removed from the list.
+* The "Team Quest" page is refreshed.
+
+
+### Kicking a player from your team
+**Trigger:** An **owner** wants to remove a **player** from his team. 
+
+**Precondition:** The **player** is in the **owner**'s team. 
+
+**Scenario:**
+
+* The **owner** clicks on "Team Quest".
+* The **owner** find the **player**'s name in the "Team Members" section and clicks "Kick".
+* The **owner** is asked to confirm his decision.
+* If the **owner** confirms, the **player** is removed from the team.
 * The "Team Quest" page is refreshed.
 
 
@@ -189,6 +203,8 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 * If 1 <= N <= 10, an entry is made on the "Quest History" page, visible to all the **players**.
 * The "Play Quest" button is removed from the main page.
 * The **player** is redirected to the main page.
+
+
 
 # Team Quest in C-panel
 
