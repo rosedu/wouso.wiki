@@ -74,7 +74,7 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 
 * The **player** clicks on "Team Quest", where he finds the "Invitations" section.
 * The **player** finds the team in the list of invitations and clicks "Accept".
-* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is no longer visible.
+* If the **team** is not full at the time, he joins the team and is kept on the "Team Quest" page. The "Invitations" section is emptied and no longer visible.
 * If the **team** is full, the **player** gets a message saying "The team was filled meanwhile." and the invitation is removed from the list.
 * The "Team Quest" page is refreshed.
 
@@ -190,7 +190,7 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 * The "Play Quest" button is removed from the main page.
 * The **player** is redirected to the main page.
 
-# Stories for Team Quest in C-panel
+# Team Quest in C-panel
 
 ## Add quest
 
@@ -201,18 +201,18 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
 * The  Staff member clicks on “Quest” and then on “Add Team Quest”
 * The Staff member has to select the number of levels the quest will have and then fill the mandatory fields:
     * Start date:
-        * The Staff member fills in the date and time the quest will be released
-        * The application doesn't permit the Staff member to fill in a wrong date.
-    * End date:
-        * The Staff member fills in the date and time the quest will end
-        * The application doesn't permit the Staff member to fill in a wrong date.
-    * Title:
-        * he Staff member fills in the name for the quest
-    * Questions:
-        * The Staff member picks the questions for each level
-        * The maximum number of questions per level is restricted depending on the level number
-        * The questions that have already been chosen for a level will be eliminated from the other level question boxes
-        * The Staff member can navigate through the level selection boxes by pressing the next and previous buttons available near the question box
-    * Question types:
-        * The Staff member picks the way the question answers are verified
-        * The Staff member has the option of either saving the quest, reseting all the fields or canceling the quest
+The Staff member fills in the date and time the quest will be released
+The application doesn't permit the Staff member to fill in a wrong date.
+End date:
+The Staff member fills in the date and time the quest will end
+The application doesn't permit the Staff member to fill in a wrong date.
+Title:
+The Staff member fills in the name for the quest
+Questions:
+The Staff member picks the questions for each level
+The maximum number of questions per level is restricted depending on the level number
+The questions that have already been chosen for a level will be eliminated from the other level question boxes
+The Staff member can navigate through the level selection boxes by pressing the next and previous buttons available near the question box
+Question types:
+The Staff member picks the way the question answers are verified
+The Staff member has the option of either saving the quest, reseting all the fields or canceling the quest
