@@ -230,8 +230,8 @@ The **"Team Quest"** page is at the center of the system. Its display will vary 
     * Title:
         * The **Staff member** fills in the name for the quest
 * If the mandatory fields have been completed, the **Staff member** can continue by pressing "Add Questions"
-        * The **Staff member** picks the questions for each level from drop-down boxes
-        * The maximum number of questions per level is restricted depending on the level number
-        * The questions that have already been chosen for a level will be eliminated from the other drop-down boxes
-        * The **Staff member** can find questions by typing searched content at the begining of the box
+    * The **Staff member** picks the questions for each level from drop-down boxes
+    * The maximum number of questions per level is restricted depending on the level number
+    * The questions that have already been chosen for a level will be eliminated from the other drop-down boxes
+    * The **Staff member** can find questions by typing searched content at the begining of the box
 * The **Staff member** has the option of either saving the quest, reseting all the fields or canceling the quest
